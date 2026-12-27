@@ -4,95 +4,155 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pakistan Defence Commandos (PDC)</title>
-
+<meta name="theme-color" content="#10251b">
+<meta name="description" content="Pakistan Defence Commando's (PDC) - Unity, Discipline and Service. Defence awareness, information integrity and humanitarian support.">
+<title>Pakistan Defence Commando's | Official Website</title>
 <style>
-body{
-margin:0;
-font-family:Arial,sans-serif;
-background:#0b1d13;
-color:white;
-}
-
-header{
-background:#14532d;
-padding:20px;
-text-align:center;
-}
-
-nav{
-background:#1f2937;
-padding:15px;
-text-align:center;
-}
-
-nav a{
-color:white;
-text-decoration:none;
-margin:15px;
-font-weight:bold;
-}
-
-.hero{
-padding:60px 20px;
-text-align:center;
-}
-<img src="IMG-20260802-WA0074.jpg" alt="PDC Logo" width="120">
-.hero h1{
-font-size:40px;
-color:#22c55e;
-}
-
-.hero p{
-font-size:20px;
-}
-
-.btn{
-display:inline-block;
-margin-top:20px;
-padding:12px 25px;
-background:#22c55e;
-color:white;
-text-decoration:none;
-border-radius:8px;
-font-weight:bold;
-}
-
-footer{
-background:#111827;
-padding:20px;
-text-align:center;
-margin-top:50px;
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#07140e;color:#f5f8f6;font-family:Arial,sans-serif;line-height:1.7}
+.wrap{width:90%;max-width:1100px;margin:auto}
+header{background:#14532d;padding:25px 0;text-align:center}
+header h1{margin:0;font-size:30px}
+header p{margin:5px}
+nav{background:#1f2937;padding:16px;text-align:center;position:sticky;top:0;z-index:10}
+nav a{color:white;text-decoration:none;margin:9px;font-weight:bold}
+.hero{text-align:center;padding:100px 15px;background:linear-gradient(140deg,#07140e,#123d27)}
+.hero h2{font-size:45px;margin:0 0 15px}
+.hero p{font-size:20px;color:#d8e8dc}
+.btn{display:inline-block;background:#20bd60;color:white;padding:14px 28px;border-radius:9px;text-decoration:none;font-weight:bold;margin:12px 5px}
+section{padding:65px 0}
+h2{font-size:30px}
+.about{background:#10251b}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#193629;padding:24px;border-radius:12px;border:1px solid #315441}
+.card h3{color:#45d483}
+.card p{color:#d0ddd4}
+.help{background:#123c29;text-align:center}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.gallery div{background:#193629;padding:35px 10px;text-align:center;border-radius:10px}
+.contact{background:#10251b}
+.contact a{color:#45d483;overflow-wrap:anywhere}
+footer{background:#111827;text-align:center;padding:25px;color:#ddd}
+@media(max-width:650px){
+ nav a{display:inline-block;margin:6px;font-size:14px}
+ .hero h2{font-size:34px}
+ .grid,.gallery{grid-template-columns:1fr}
 }
 </style>
-
 </head>
-
 <body>
 
 <header>
-<h2>Pakistan Defence Commandos (PDC)</h2>
+<h1>Pakistan Defence Commando's (PDC)</h1>
 <p>Unity • Discipline • Service</p>
 </header>
 
 <nav>
-<a href="#">Home</a>
-<a href="#">About</a>
-<a href="#">News</a>
-<a href="#">Gallery</a>
-<a href="#">Helping Hands</a>
-<a href="#">Contact</a>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#focus">Our Focus</a>
+<a href="#news">News</a>
+<a href="#help">Helping Hands</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
 </nav>
 
-<section class="hero">
-<h1>Welcome to PDC</h1>
-<p>Official Website of Pakistan Defence Commandos</p>
-<a class="btn" href="#">Explore</a>
+<div class="hero" id="home">
+<h2>Welcome to PDC</h2>
+<p>Official Website of Pakistan Defence Commando's</p>
+<p>Defence Awareness • Geopolitics • Information Integrity • Humanity</p>
+<a class="btn" href="#about">Explore PDC</a>
+<a class="btn" href="#contact">Contact Us</a>
+<h3 style="color:#d5b66b">SILENT FORCE. UNSEEN IMPACT.</h3>
+</div>
+
+<section class="about" id="about">
+<div class="wrap">
+<h2>About Pakistan Defence Commando's</h2>
+<p>Pakistan Defence Commando's (PDC) is a community-driven digital initiative focused on defence awareness, responsible information sharing, geopolitics and positive social activities.</p>
+<p>Our mission is to encourage fact-based awareness, promote responsible communication and contribute to humanitarian causes.</p>
+</div>
+</section>
+
+<section id="focus">
+<div class="wrap">
+<h2>Our Areas of Focus</h2>
+<div class="grid">
+<div class="card">
+<h3>Defence Awareness</h3>
+<p>Sharing educational defence information and updates with responsibility.</p>
+</div>
+<div class="card">
+<h3>Geopolitics</h3>
+<p>Promoting informed understanding of regional and international developments.</p>
+</div>
+<div class="card">
+<h3>Information Integrity</h3>
+<p>Encouraging fact-checking, source verification and media literacy.</p>
+</div>
+<div class="card">
+<h3>Digital Community</h3>
+<p>Connecting our community through digital platforms and awareness campaigns.</p>
+</div>
+<div class="card">
+<h3>Humanitarian Support</h3>
+<p>Supporting verified welfare initiatives with dignity and transparency.</p>
+</div>
+<div class="card">
+<h3>Community Service</h3>
+<p>Promoting unity, discipline, positive engagement and public awareness.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="about" id="news">
+<div class="wrap">
+<h2>PDC News & Updates</h2>
+<p>Official announcements, awareness campaigns and verified updates will be published here.</p>
+<p>Follow our official social media channels for the latest activities.</p>
+</div>
+</section>
+
+<section class="help" id="help">
+<div class="wrap">
+<h2>PDC Helping Hands</h2>
+<p>Humanity • Transparency • Trust</p>
+<p>Our welfare initiative aims to support deserving families through verified cases, transparent updates and community cooperation.</p>
+<a class="btn" href="mailto:pakistandefencecommandos@gmail.com?subject=PDC%20Helping%20Hands">Contact for Welfare Support</a>
+</div>
+</section>
+
+<section id="gallery">
+<div class="wrap">
+<h2>PDC Gallery</h2>
+<div class="gallery">
+<div>PDC Activities</div>
+<div>Awareness Campaigns</div>
+<div>Helping Hands Projects</div>
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="wrap">
+<h2>Contact PDC</h2>
+<p>Official Email: <a href="mailto:pakistandefencecommandos@gmail.com">pakistandefencecommandos@gmail.com</a></p>
+<p>YouTube: <a href="https://youtube.com/@team_pdc" target="_blank">@Team_PDC</a></p>
+<p>Instagram: <a href="https://instagram.com/pdcommandos" target="_blank">@PDCommandos</a></p>
+<p>Instagram: <a href="https://instagram.com/nawabfebiofficial" target="_blank">@NawabFebiOfficial</a></p>
+</div>
 </section>
 
 <footer>
-© 2026 Pakistan Defence Commandos (PDC). All Rights Reserved.
+<p>© <span id="year">2026</span> Pakistan Defence Commando's (PDC). All Rights Reserved.</p>
+<p>Unity • Discipline • Service</p>
 </footer>
+
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
 
 </body>
 </html>
